@@ -51,7 +51,11 @@ function Home() {
           <div className={`terminal-home__response${whoami.done ? ' terminal-home__response--visible' : ''}`}>
             <div className="terminal-reveal">
               <h1 id="home-title">Srinivas I B</h1>
-              <p className="home-role">CS @ UW–Madison '28</p>
+              <p className="home-role">
+                <span>CS @ UW–Madison '28</span>
+                <span className="home-role__sep"> · </span>
+                <span>Incoming SWE Intern @ Meta</span>
+              </p>
             </div>
 
             <p className="home-summary terminal-reveal">

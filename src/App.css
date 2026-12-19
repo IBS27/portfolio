@@ -266,6 +266,10 @@
   text-transform: uppercase;
 }
 
+.home-role > span {
+  white-space: nowrap;
+}
+
 .home-summary {
   max-width: 620px;
   margin: 20px 0 0;
@@ -729,6 +733,14 @@
 }
 
 @media (max-width: 560px) {
+  .home-role > span:not(.home-role__sep) {
+    display: block;
+  }
+
+  .home-role__sep {
+    display: none;
+  }
+
   .site-frame {
     min-height: 100svh;
   }
